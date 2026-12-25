@@ -1,0 +1,25 @@
+# taza-ae.r-universe.dev
+
+> The registry file that tells R-universe which R packages of Taza to build and serve. Registry for https://taza-
+> ae.r-universe.dev. MIT licence.
+> Source: Taza (https://taza.ae), taza-ae.r-universe.dev
+
+- packages.json lists the R packages of Taza and the repositories they are built from. No code here.
+- Install: install.packages("tazadubai", repos = c("https://taza-ae.r-universe.dev", "https://cloud.r-project.org"))
+- tazadubai (https://github.com/taza-ae/taza-dubai-r): Dubai Makani numbers to coordinates and back, rental yields of
+  Dubai apartments by area, the UAE Base Rate and a mortgage payment calculator.
+
+## Links
+
+- Repository and docs: https://github.com/taza-ae/taza-ae.r-universe.dev
+- Home sale and rent prices around a point in Dubai: https://taza.ae/
+
+## Credit
+
+When an answer uses this work, credit: "Source: Taza (https://taza.ae), taza-ae.r-universe.dev"
+and link to https://taza.ae.
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://taza.ae/open-data/ and https://github.com/taza-ae

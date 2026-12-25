@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), taza-ae.r-universe.dev. If you use this work in research, please cite it as below."
+type: software
+title: "taza-ae.r-universe.dev: the R-universe registry of Taza"
+abstract: >-
+  The package registry of Taza on R-universe: one JSON file that lists our R packages and where their sources are.
+  R-universe reads it, builds each package for Windows, macOS and Linux on every change, and serves them from
+  https://taza-ae.r-universe.dev.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://github.com/taza-ae/taza-ae.r-universe.dev"
+repository-code: "https://github.com/taza-ae/taza-ae.r-universe.dev"
+license: MIT
+keywords:
+  - R
+  - R-universe
+  - registry
+  - Dubai
+  - UAE
+  - Makani

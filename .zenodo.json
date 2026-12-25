@@ -1,0 +1,43 @@
+{
+  "title": "taza-ae.r-universe.dev: the R-universe registry of Taza",
+  "description": "<p>The registry file that tells R-universe which R packages of Taza to build and serve. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-ae.r-universe.dev.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "R",
+    "R-universe",
+    "registry",
+    "Dubai",
+    "UAE",
+    "Makani"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza-ae.r-universe.dev",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/taza-dubai-r",
+      "relation": "hasPart",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng"
+}
