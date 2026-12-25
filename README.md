@@ -42,7 +42,8 @@ ordinary R repository. A push to a package's source is picked up by itself; a ne
 ]
 ```
 
-Build logs and check results of each package are on its [R-universe page](https://taza-ae.r-universe.dev/builds).
+Build logs and check results of each package are on its R-universe page, for example
+[tazadubai](https://taza-ae.r-universe.dev/tazadubai).
 
 ## How to credit
 
