@@ -1,6 +1,6 @@
 {
   "title": "taza-ae.r-universe.dev: the R-universe registry of Taza",
-  "description": "<p>The registry file that tells R-universe which R packages of Taza to build and serve. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-ae.r-universe.dev.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>The registry file that tells R-universe which R packages of Taza to build and serve. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-ae.r-universe.dev.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "upload_type": "software",
   "creators": [
     {
